@@ -17,6 +17,6 @@ and general functions
 # Example Code
 [Range : recording](https://github.com/liqurt/dontDropYourMic/blob/master/app/src/main/java/ysi/gachon/ddym/recording.java)
 
-[Color : detection](null)
+[Color : detection](https://github.com/liqurt/dontDropYourMic/blob/master/MFCC%20comparison.py)
 
 [General : searching](https://github.com/liqurt/dontDropYourMic/blob/master/app/src/main/java/ysi/gachon/ddym/MainActivity.java)

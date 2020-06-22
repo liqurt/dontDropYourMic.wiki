@@ -7,6 +7,7 @@ Organization : Software department of Gachon University
 
 Date : 2019-03
 
+
 # Motivation
 I love playing in 'No-rae-bang' But I don't know what to sing. Because I am ignorant about my vocal range and color. The songs on the popular charts were mostly on streaming sites, not for me. Most music applications have recommended good songs to listen to.
 

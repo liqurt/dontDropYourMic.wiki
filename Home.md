@@ -29,3 +29,6 @@ Recording - Detect Range - Networking(with recorded voice) - Return similar voic
 [General : searching](https://github.com/liqurt/dontDropYourMic/blob/master/app/src/main/java/ysi/gachon/ddym/MainActivity.java)
 
 [General : networking](https://github.com/liqurt/dontDropYourMic/blob/master/server.py)
+
+# Youtube Link
+https://youtu.be/Dy0UBc5q-qA
